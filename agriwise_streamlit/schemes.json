@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-12-21",
+  "schemes": [
+    {
+      "id": "pm_kisan",
+      "name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "benefit": "₹6,000 per year paid in 3 equal installments of ₹2,000 via Direct Benefit Transfer (DBT).",
+      "category": "Income Support",
+      "eligibility_desc": "All landholding Indian farmer families with cultivable land in their name (excluding income tax payers, most government employees, pensioners getting ₹10,000+/month, and registered professionals). Mandatory eKYC and Aadhaar seeding required.",
+      "docs": "Aadhaar Card, Land Records (Patta/Khatauni/7-12/RTC), Aadhaar-linked Bank Account",
+      "link": "https://pmkisan.gov.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Central scheme; land-record verification is handled by the State/UT Agriculture Department."
+    },
+    {
+      "id": "pmfby",
+      "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+      "benefit": "Low-premium crop insurance: 2% for Kharif, 1.5% for Rabi, and 5% for horticultural crops.",
+      "category": "Crop Insurance",
+      "eligibility_desc": "All farmers (both landowners and tenant/sharecropper farmers with valid tenancy agreements) growing notified crops in notified areas.",
+      "docs": "Aadhaar Card, Land Record or Tenancy Agreement, Bank Passbook, Sowing Certificate",
+      "link": "https://pmfby.gov.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Coverage depends on notified crops, seasons, and district-level implementation in your state."
+    },
+    {
+      "id": "pm_kmdy",
+      "name": "PM-KISAN Maandhan Yojana (Pension Scheme)",
+      "benefit": "Guaranteed ₹3,000/month pension after age 60 (farmers can opt to pay contribution from PM-KISAN benefits).",
+      "category": "Pension & Security",
+      "eligibility_desc": "Small and marginal farmers aged 18 to 40 years with cultivable land up to 2 hectares (~4.94 acres), not enrolled in NPS/ESIC/EPFO and not income-tax payers.",
+      "docs": "Aadhaar Card, Savings Bank Account, Land Records",
+      "link": "https://maandhan.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Enrolment is available nationwide through Common Service Centres (CSCs) and State Nodal Officers."
+    },
+    {
+      "id": "kcc",
+      "name": "Kisan Credit Card (KCC)",
+      "benefit": "Short-term working capital crop loans at subsidized interest rates (effectively 4% p.a. with timely repayment).",
+      "category": "Credit / Loan",
+      "eligibility_desc": "All farmers—individual/joint landowners, tenant farmers, oral lessees, and sharecroppers.",
+      "docs": "ID & Address Proof, Land Ownership / Lease Documents, Passport Photos",
+      "link": "https://www.myscheme.gov.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Interest subvention terms and documentation checks are finalized by participating banks in your state."
+    },
+    {
+      "id": "shc",
+      "name": "Soil Health Card (SHC) Scheme",
+      "benefit": "Free soil testing report every 2–3 years detailing NPK, pH, and micronutrient status with fertilizer recommendations.",
+      "category": "Soil & Advisory",
+      "eligibility_desc": "All farmers across India owning or cultivating agricultural land.",
+      "docs": "Aadhaar Card, Land Survey Number / Local Agriculture Office Registration",
+      "link": "https://soilhealth.dac.gov.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Soil sample collection and lab testing are coordinated by State Soil Testing Laboratories."
+    },
+    {
+      "id": "pmksy",
+      "name": "PMKSY – Per Drop More Crop (Micro Irrigation Subsidy)",
+      "benefit": "Financial subsidy for installing drip and sprinkler irrigation systems (higher subsidy for small/marginal farmers).",
+      "category": "Irrigation Subsidy",
+      "eligibility_desc": "All farmers with cultivable land (landowners or registered lessees depending on state norms).",
+      "docs": "Aadhaar Card, Land Record, Bank Details, Quotation from Approved Supplier",
+      "link": "https://pmksy.gov.in/",
+      "last_verified": "2026-12-21",
+      "state_note": "Subsidy percentages and tenant/lessee eligibility vary by State/UT micro-irrigation guidelines."
+    }
+  ]
+}
