@@ -4,3 +4,4 @@ pypdf
 google-genai
 python-dotenv
 gTTS
+deep-translator
